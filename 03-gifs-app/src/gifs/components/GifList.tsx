@@ -1,4 +1,4 @@
-import type { Gif } from "../../mock-data/gifs.mocks";
+import type { Gif } from "../interfaces/gif.interface"; 
 import type { FC } from "react";
 
 interface Props{
